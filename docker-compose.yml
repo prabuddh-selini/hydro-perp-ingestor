@@ -1,0 +1,18 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: admin_user
+      POSTGRES_PASSWORD: admin_pass
+      POSTGRES_DB: hydrodb
+    ports: ["5432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  pgweb:
+    image: sosedoff/pgweb:0.14.0
+    depends_on: [db]
+    ports: ["8081:8081"]
+    environment:
+      DATABASE_URL: postgres://admin_user:admin_pass@db:5432/hydrodb?sslmode=disable
+volumes:
+  pgdata:

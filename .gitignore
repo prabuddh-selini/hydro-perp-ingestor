@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iml
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Logs & local artifacts
+logs/
+*.log
+*.tmp
+*.pid
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Local state/cache
+perp_state.json
+/state/
+.cache/
+*.sqlite
+*.db
+
+# Raw dumps / scratch
+raw/
+*.zst
+*.zstd
+*.msgpack
+*.mpack
+*.bin
+
+# Docker (if you add later)
+docker-data/
+*.local.yml
+
+# Grafana exports (if you export dashboards here)
+grafana-exports/
